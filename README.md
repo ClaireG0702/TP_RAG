@@ -209,7 +209,3 @@ Ce projet couvre les concepts clés du RAG :
 ## 👤 Auteur
 
 Projet réalisé dans le cadre d'un cours d'IA à l'IMAC.
-
----
-
-**Besoin d'aide ?** Vérifiez d'abord le dépannage ci-dessus ! 🚀
