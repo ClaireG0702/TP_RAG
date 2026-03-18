@@ -1,0 +1,38 @@
+Netherite is a material from the Nether, used primarily to upgrade diamond gear. Netherite items are more powerful and durable than diamond, and in dropped-item form are resistant to burning by fire or lava. Netherite blocks are also unbreakable by the strongest explosions from normal gameplay (such as TNT), with the exception of blue wither skulls. It is also used as a blast shield in redstone contraptions due to its ability to block explosions while being able to be moved by pistons.
+
+
+== Blocks and items ==
+Many blocks and items make netherite, are made with netherite, are used to upgrade gear to netherite, or are directly 
+stated to be netherite. They are:
+
+Ancient Debris: the blast-resistant ore form rarely found at low depths in the Nether or as loot in bastion remnants, which may also contain netherite scraps and ingots.
+Netherite Scrap: an item obtained by smelting ancient debris, used to craft netherite ingots.
+Netherite Ingot: an item obtained by crafting 4 netherite scraps with 4 gold ingots, used for crafting and upgrading diamond gear to netherite.
+Netherite Upgrade: one of the 19 smithing templates, found as loot in bastion remnants, that is used for upgrading diamond gear to netherite.
+Block of Netherite: the block form of netherite, crafted with 9 netherite ingots.
+
+
+=== Joke feature ===
+In snapshot 20w14∞, the swaggiest stairs ever were temporarily added as an April Fool's joke. It was the stair variant of the netherite block.
+
+
+== Gear ==
+Netherite gear is made by upgrading diamond gear with a netherite upgrade template, at a smithing table. These are:
+
+Netherite Sword
+Netherite Pickaxe
+Netherite Axe
+Netherite Shovel
+Netherite Hoe
+Netherite Helmet
+Netherite Chestplate
+Netherite Leggings
+Netherite Boots
+Netherite Spear
+Netherite Horse Armor
+
+
+== History ==
+
+
+== References ==

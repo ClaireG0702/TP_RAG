@@ -1,0 +1,285 @@
+The Nether is a dangerous, hell-like dimension containing fire, lava, fungal vegetation, many hostile mobs, and exclusive structures and biomes.
+
+
+== Accessing ==
+
+To access the Nether dimension, a player needs to construct a nether portal within the confines of the Overworld. It's important to note that portals created in the End will not function for this purpose. To assemble the portal, the player's initial task involves building a rectangular frame using blocks of obsidian. The frame's dimensions can vary, with the smallest permissible size being 4 blocks × 5 blocks, and the largest being 23 blocks × 23 blocks. Once the frame has been properly constructed, it can be activated by introducing fire into the frame. This can be accomplished using various ignition methods such as flint and steel, fire charge, dispensers, or any substance capable of setting fire ablaze.
+The portal allows most entities (with the exception of the wither, the ender dragon, and entities riding or being ridden by another entity) to be transported to a corresponding portal in the Nether. In Survival, the player must stand in a nether portal for 4 seconds to get to the Nether. The player can step out of a portal before it completes its animation to abort the teleport. The portal plays a sound effect while the player is inside it. If there is no corresponding portal, a new 4×5 portal is created. The portal can be destroyed by breaking the obsidian frame, by a nearby explosion, or by placing water in the Overworld or lava into it with a bucket or dispenser. Any of the blocks in the corners can be destroyed without destroying the portal.
+In the former Old‌ world type, it is impossible to construct a nether portal. The portal block must be placed using cheats. When done, the Nether has the same 256×256 borders as the Overworld, and if a nether portal is then made in the Nether, it can spawn the player outside the world barrier.
+If cheats are enabled, players can also teleport to the Nether without using a nether portal: the syntax is /execute in the_nether in Java Edition, and /execute in nether in Bedrock Edition.
+
+
+== Traits ==
+Bedrock comprises the top (including and below layer 127) and bottom 4 layers in a rough pattern, essentially making the Nether 128 blocks high unlike the Overworld's 384. In the worlds of the Java and Bedrock Editions, the Nether is 60x60 milion wide and long, Just like overworld. In Bedrock Edition, the build limit in the Nether is 128 blocks, despite it being 256 in the End, and 320 in the Overworld. 
+The Nether has no daylight cycle and no weather. Natural sources of light include fire, lava, portals, shroomlights and glowstone. Even with a light level of 0, the Nether has a dim ambient light (roughly equivalent to light level 8 in the Overworld). Light otherwise functions exactly the same as it does in the Overworld and the End.
+The majority of flora in the Nether is fungus-based as opposed to plants. The Nether "grass" consists of specialized Nether mycelium (known as "nylium"). The Nether features its own unique fungi (including nether wart), as well as equivalent huge fungi which serve as trees. The stems of the huge fungi function as logs. Also present are a number of native vines and roots.
+With the exception of the Strider and the Zombified Piglin (Zombie Pigman in older versions) all creatures found in the Nether are hostile and potentially dangerous. Zombified Piglins/Zombie Pigmen are passive until one is attacked, at which point all of them (not just the one attacked) will become hostile to the offending entity. Because of this, they are considered a neutral mob.
+Locations in the Nether correlate to Overworld coordinates, but horizontal Overworld distances are scaled down by a ratio of 8:1 for travel in the Nether. Therefore, traveling one block in the Nether means traveling eight blocks in the Overworld. For example, in a perfect scenario, a player who enters a portal in the Overworld at x=0, z=0 and travels in the Nether to x=1000, z=1000 returns to the Overworld at x=8000, z=8000. This makes portals a useful tool for traveling long distances in the Overworld.
+
+Most items and blocks in the Nether function the same as they do in the Overworld, with a few notable exceptions: 
+
+Beds explode and cause fires when a player attempts to sleep in one. It has an explosion power of 5. The explosion is larger than that of TNT, which has an explosion power of 4. They cannot be used as a respawn point.
+One has to use a powered respawn anchor to respawn in the Nether, but when it runs out of charges, the player once again respawns in the Overworld.
+There is no way to place liquid water in the Nether without the use of commands, except inside a cauldron. These can be used to put out a player on fire, but are difficult to center oneself in.
+Using water buckets produces steam particles and a hissing sound, leaving the player with an empty bucket.
+Ice that is melted or smashed in the Nether does not produce water.
+A wet sponge instantly becomes a regular sponge when placed.
+If somehow placed using cheats or when placed inside a cauldron, water takes on a reddish-brown color.‌
+Lava flows twice as far (eight blocks) and six times as fast in the Nether compared to Overworld, basically water's equivalent flow characteristics from the Overworld.
+Grass blocks and leaves take a dead-looking brownish color because the Nether is dry and hot.
+Maps generate a brown-gray static pattern. The player's direction indicator spins randomly; its location is still relative to the player's location in the Nether, except in the New Nintendo 3DS Edition, where it is always in the center of the map. Usable significantly for lava ocean travel via strider. Putting the map in the off-hand minimizes the map to help see one's strider footing.
+Clocks spin wildly, making it impossible to tell the time while in the Nether. Compasses also spin wildly unless connected to a lodestone, which they then point toward.
+Snow golems rapidly take fire damage and die, due to the Nether being dry and hot. However, they can survive if they have the Fire Resistance status effect.‌
+Stalactites produce lava particles instead of water particles, and do not convert mud above them into clay.
+
+
+== Environment ==
+The Nether features unique cave-like terrain with no sky. Lava and fire are common hazards everywhere in the Nether. Areas distant from the player are shrouded in fog of red or blue. The shape of the terrain in the Nether is independent of the biome distribution; instead, the biome alters the surface material and adds terrain features to the netherrack terrain. 
+
+
+=== Biomes ===
+
+The Nether is divided into several biomes, just like the Overworld, each featuring unique terrain, mobs, structures, ambience, etc. There are currently five biomes in the Nether.
+
+
+=== Generated structures ===
+The Nether contains a variety of unique generated structures. Though equally vast, it contains far fewer types of generated structures than the Overworld.
+
+
+=== Terrain features ===
+The Nether has a lot of different terrain features which generate within the biomes of the Nether. 
+
+
+=== Mobs ===
+The Nether is home to its own share of mobs, most of which are fire- and lava-proof. Skeletons, chickens, and endermen are the only Overworld mobs that can naturally spawn in the Nether; in Java Edition, baby zombified piglins may spawn as chicken jockeys.
+Other Overworld mobs do not naturally spawn in the Nether but can be teleported through portals (with the exception of withers and ender dragons).
+
+
+=== Blocks ===
+
+
+==== Naturally generated ====
+Naturally generated blocks includes those that are created through the world seed.
+
+
+==== Naturally created ====
+Naturally created blocks are created through a combination of events that lead these blocks to be placed by natural causes, not by the player.
+
+
+==== Structures ====
+These blocks are generated as part of nether fortresses, bastion remnants, and ruined portals, but only when the "generated structures" option is on.
+
+
+== Technical information ==
+
+
+=== ID ===
+
+
+=== Folder ===
+In Java Edition, the Nether is stored in .minecraft/saves/worldname/DIM-1. Deleting this folder resets the Nether, so that all player-made changes and buildings in that dimension are undone.
+In Bedrock Edition, the com.mojang/minecraftWorlds/world ID/db folder contains several collections of chunks. Some of these files are used for the Nether, but it is impossible to tell which ones simply by reading the file name.
+
+
+== Achievements ==
+
+
+== Advancements ==
+There is a whole tab dedicated to the Nether in the advancement system, all involving visiting the Nether in some way in order to advance.
+
+
+== Video ==
+
+
+== History ==
+
+
+== Issues ==
+Issues relating to "The Nether" are maintained on the bug tracker. Report issues there.
+
+
+== Trivia ==
+Upon entering the Nether as a single player, the passage of time freezes in the Overworld, resuming when the player returns unless the /forceload command is used. This is due to the spawn chunks no longer being ticked, and not chunks loading and unloading as some players believe. The spawn chunks are kept loaded when there are no players in the Overworld, but most stuff other than basic redstone stops working.
+The numbers for the 3 dimensions are -1=the Nether, 0=Overworld, 1=the End. This contributes to a misconception that the Nether is "below" the Overworld, although Dinnerbone confirmed that they are simply separate dimensions.
+In Bedrock Edition, if a section of the bedrock ceiling is removed (e.g., through commands) mobs can spawn directly below where the ceiling should be, despite the surface density cap in the Nether being 0.
+In Legacy Console Edition, the size of the Nether is limited, with bedrock walls surrounding it on all sides. The Overworld-Nether ratio varies depending on the world size: it is 1:3 for Classic and Small worlds, 1:6 for Medium worlds, and 1:8 (the same as Java and Bedrock editions) for Large worlds.
+The crimson and warped forest biomes are suggested to decontaminate the Nether environment from potential landfill pollution that coincides with the presence of Ancient Debris, as stated from an article from the official Minecraft website regarding netherite scrap.
+
+
+== Gallery ==
+
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+
+
+=== Pre-Nether Update ===
+
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+
+
+=== In other media ===
+
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+		
+			
+			
+		
+
+
+== References ==
+
+
+== External links ==
+Visit the Nether! — Minecraft.net on October 11, 2019
+Nightmares in the Nether — Minecraft.net on June 9, 2020
+The Nether and I  — Minecraft.net on June 14, 2020
+A briefish history of the Nether — Minecraft.net on March 8, 2021
+"Minecraft: The Great Wild | The Nether"  – Minecraft on YouTube, August 26, 2023

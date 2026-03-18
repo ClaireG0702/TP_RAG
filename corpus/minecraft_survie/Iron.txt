@@ -1,0 +1,34 @@
+Iron is a material found in the Overworld. It spawns naturally in iron ore veins and blobs, which drops raw iron, then the raw iron can be smelted into iron ingots. The iron ingots can be crafted into blocks, items, tools, and armor.
+
+
+== Blocks and items ==
+Iron Ore, an ore found underground
+Deepslate Iron Ore, a variant found in the deepslate layer of the world
+Raw Iron, an item that drops from iron ore when mined
+Iron Ingot, an item created by smelting raw iron
+Iron Nugget, an item obtained by smelting iron tools, weapons, or armor
+Block of Raw Iron, a block used for compact raw iron storage
+Block of Iron, a block used for compact iron storage
+Iron Bars, a block similar to glass panes but is more blast-resistant
+Iron, an element included in Minecraft Education
+Iron Trapdoor, a trapdoor that has to be activated by redstone
+Iron Door, a door that has to be activated by redstone
+Iron Golem Spawn Egg
+
+
+== Mobs and entities ==
+Iron Golem − a neutral mob, that protects villagers or the player that spawned them
+
+
+== Gear and tools ==
+
+
+== Gameplay ==
+Iron Tier
+Iron Armor material
+
+
+== Minecraft Dungeons ==
+Iron Golem
+Iron Hide Amulet
+Iron Golem Cape
